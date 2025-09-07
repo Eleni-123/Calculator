@@ -1,0 +1,67 @@
+.calculator {
+  background-color: #efebeb;
+  border: 1px solid black;
+  border-radius: 5px;
+  align-items: center;
+  max-width: 400px;
+  height: auto;
+  box-shadow: 0 1px 3px gray;
+  justify-self: center;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 5px 5px;
+  margin: 0 15px 0 15px;
+  width: auto;
+}
+
+#result {
+  margin: 5px 5px 10px 5px;
+  display: flex;
+  justify-self: center;
+  border: 1px solid black;
+  box-shadow: 0 1px 3px gray;
+  width: auto;
+}
+
+button {
+  border: none;
+  margin-bottom: 5px;
+  text-align: center;
+  box-shadow: 0 1px 3px gray;
+  border-radius: 5px;
+}
+
+button:hover {
+  background-color: rgb(145, 144, 144);
+}
+
+.clear {
+  background-color: red;
+  color: white;
+  font-weight: 200;
+  cursor: pointer;
+}
+
+.operator {
+  background-color: rgb(132, 176, 237);
+  color: white;
+  font-weight: 200;
+  cursor: pointer;
+}
+
+.equals_to {
+  background-color: rgb(37, 227, 37);
+  color: white;
+  font-weight: 200;
+  cursor: pointer;
+  grid-row: span 2;
+}
+
+.number {
+  font-weight: 200;
+  cursor: pointer;
+  background-color: #fff;
+}
